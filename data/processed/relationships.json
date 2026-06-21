@@ -1,0 +1,2899 @@
+[
+  {
+    "chunk_id": "art_1_chunk_1",
+    "article_id": "art_1",
+    "relationships": [
+      {
+        "source": "Cyrus Rashtchian",
+        "relation": "WORKS_FOR",
+        "target": "Google Research"
+      },
+      {
+        "source": "Da-Cheng Juan",
+        "relation": "WORKS_FOR",
+        "target": "Google Research"
+      },
+      {
+        "source": "Cyrus Rashtchian",
+        "relation": "INTRODUCES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Da-Cheng Juan",
+        "relation": "INTRODUCES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Cyrus Rashtchian",
+        "relation": "LAUNCHED",
+        "target": "LLM Re-Ranker"
+      },
+      {
+        "source": "Da-Cheng Juan",
+        "relation": "LAUNCHED",
+        "target": "LLM Re-Ranker"
+      },
+      {
+        "source": "LLM Re-Ranker",
+        "relation": "IS_PART_OF",
+        "target": "Vertex AI RAG Engine"
+      },
+      {
+        "source": "Vertex AI RAG Engine",
+        "relation": "IS_A",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "LLM Re-Ranker",
+        "relation": "IMPROVES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "ICLR 2025",
+        "relation": "FOCUSES_ON",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Cyrus Rashtchian",
+        "relation": "INVESTIGATES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Da-Cheng Juan",
+        "relation": "INVESTIGATES",
+        "target": "Retrieval Augmented Generation"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_1_chunk_2",
+    "article_id": "art_1",
+    "relationships": [
+      {
+        "source": "FLAMe",
+        "relation": "BASED_ON",
+        "target": "PaLM 24B"
+      },
+      {
+        "source": "FLAMe",
+        "relation": "PERFORMS_WORSE_THAN",
+        "target": "Gemini 1.5 Pro"
+      },
+      {
+        "source": "Gemini 1.5 Pro",
+        "relation": "OUTPERFORMS",
+        "target": "FLAMe"
+      },
+      {
+        "source": "Gemini 1.5 Pro",
+        "relation": "OUTPERFORMS",
+        "target": "TRUE-NLI"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_1_chunk_3",
+    "article_id": "art_1",
+    "relationships": [
+      {
+        "source": "Gemini",
+        "relation": "COMPARES",
+        "target": "Gemma"
+      },
+      {
+        "source": "FreshQA",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "HotPotQA",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "MuSiQue",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Augmented Generation"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_1_chunk_4",
+    "article_id": "art_1",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_2_chunk_1",
+    "article_id": "art_2",
+    "relationships": [
+      {
+        "source": "GraphRAG",
+        "relation": "IMPROVES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "MiniRAG",
+        "relation": "IMPLEMENTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "VideoRAG",
+        "relation": "IMPLEMENTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "SafeRAG",
+        "relation": "COMPARES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Agentic RAG",
+        "relation": "IMPROVES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "TrustRAG",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Enhancing RAG: Best Practices",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Chain of Retrieval Augmented Generation",
+        "relation": "IMPROVES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "Fact, Fetch and Reason",
+        "relation": "INTRODUCES",
+        "target": "FRAMES"
+      },
+      {
+        "source": "FRAMES",
+        "relation": "COMPARES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "LONG 2 RAG",
+        "relation": "COMPARES",
+        "target": "Retrieval Augmented Generation"
+      },
+      {
+        "source": "IBM",
+        "relation": "CREATED",
+        "target": "IBM Bob"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_2_chunk_2",
+    "article_id": "art_2",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_3_chunk_1",
+    "article_id": "art_3",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_3_chunk_2",
+    "article_id": "art_3",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_3_chunk_3",
+    "article_id": "art_3",
+    "relationships": [
+      {
+        "source": "Agada Joseph Oche",
+        "relation": "AFFILIATED_WITH",
+        "target": "Bredesen Center for Interdisciplinary Research"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_3_chunk_4",
+    "article_id": "art_3",
+    "relationships": [
+      {
+        "source": "Lewis2020",
+        "relation": "INTRODUCED",
+        "target": "Retrieval Augmented Generation"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_3_chunk_5",
+    "article_id": "art_3",
+    "relationships": [
+      {
+        "source": "The seminal work of (Lewis2020)",
+        "relation": "USES",
+        "target": "BART encoder–decoder"
+      },
+      {
+        "source": "The seminal work of (Lewis2020)",
+        "relation": "IMPROVED",
+        "target": "open-domain question answering"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_3_chunk_6",
+    "article_id": "art_3",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_3_chunk_7",
+    "article_id": "art_3",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_3_chunk_8",
+    "article_id": "art_3",
+    "relationships": [
+      {
+        "source": "Karpukhin2020",
+        "relation": "INTRODUCED",
+        "target": "Retrieval-Augmented Generation (RAG)"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_3_chunk_9",
+    "article_id": "art_3",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "DESCRIBED_IN",
+        "target": "Lewis2020"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "DESCRIBED_IN",
+        "target": "Karpukhin2020"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_4_chunk_1",
+    "article_id": "art_4",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_4_chunk_2",
+    "article_id": "art_4",
+    "relationships": [
+      {
+        "source": "Instaclustr",
+        "relation": "SUPPORTS",
+        "target": "Apache Cassandra"
+      },
+      {
+        "source": "Instaclustr",
+        "relation": "SUPPORTS",
+        "target": "Apache Kafka"
+      },
+      {
+        "source": "Instaclustr",
+        "relation": "SUPPORTS",
+        "target": "OpenSearch"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_4_chunk_3",
+    "article_id": "art_4",
+    "relationships": [
+      {
+        "source": "Instaclustr",
+        "relation": "PROVIDES_PLATFORM_FOR",
+        "target": "Apache Cassandra"
+      },
+      {
+        "source": "Instaclustr",
+        "relation": "PROVIDES_PLATFORM_FOR",
+        "target": "Apache Kafka"
+      },
+      {
+        "source": "Instaclustr",
+        "relation": "PROVIDES_PLATFORM_FOR",
+        "target": "OpenSearch"
+      },
+      {
+        "source": "Chris Carter",
+        "relation": "DRIVES_INNOVATION_IN",
+        "target": "Instaclustr"
+      },
+      {
+        "source": "Chris Carter",
+        "relation": "FOCUSES_ON",
+        "target": "Apache Kafka"
+      },
+      {
+        "source": "Chris Carter",
+        "relation": "FOCUSES_ON",
+        "target": "Apache Cassandra"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_4_chunk_4",
+    "article_id": "art_4",
+    "relationships": [
+      {
+        "source": "DeepSeek",
+        "relation": "INCLUDES",
+        "target": "DeepSeek-R1"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_4_chunk_5",
+    "article_id": "art_4",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_4_chunk_6",
+    "article_id": "art_4",
+    "relationships": [
+      {
+        "source": "LLaMA 4",
+        "relation": "SPONSORED_BY",
+        "target": "Meta AI"
+      },
+      {
+        "source": "Qwen",
+        "relation": "SPONSORED_BY",
+        "target": "Alibaba Cloud"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_4_chunk_7",
+    "article_id": "art_4",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_4_chunk_8",
+    "article_id": "art_4",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_4_chunk_9",
+    "article_id": "art_4",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_5_chunk_1",
+    "article_id": "art_5",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_5_chunk_2",
+    "article_id": "art_5",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_5_chunk_3",
+    "article_id": "art_5",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_5_chunk_4",
+    "article_id": "art_5",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_6_chunk_1",
+    "article_id": "art_6",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_6_chunk_2",
+    "article_id": "art_6",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_6_chunk_3",
+    "article_id": "art_6",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_6_chunk_4",
+    "article_id": "art_6",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_6_chunk_5",
+    "article_id": "art_6",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_7_chunk_1",
+    "article_id": "art_7",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_7_chunk_2",
+    "article_id": "art_7",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_7_chunk_3",
+    "article_id": "art_7",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_7_chunk_4",
+    "article_id": "art_7",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_8_chunk_1",
+    "article_id": "art_8",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_8_chunk_2",
+    "article_id": "art_8",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_8_chunk_3",
+    "article_id": "art_8",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_8_chunk_4",
+    "article_id": "art_8",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_8_chunk_5",
+    "article_id": "art_8",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_9_chunk_1",
+    "article_id": "art_9",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_1",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_2",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_3",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_4",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_5",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_6",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_7",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_8",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_10_chunk_9",
+    "article_id": "art_10",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_11_chunk_1",
+    "article_id": "art_11",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_11_chunk_2",
+    "article_id": "art_11",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_11_chunk_3",
+    "article_id": "art_11",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_12_chunk_1",
+    "article_id": "art_12",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_12_chunk_2",
+    "article_id": "art_12",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_1",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_2",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_3",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_4",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_5",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_6",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_7",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_8",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_9",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_10",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_11",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "OECD",
+        "relation": "INTRODUCED",
+        "target": "AI terminology"
+      },
+      {
+        "source": "OECD",
+        "relation": "PUBLISHED",
+        "target": "OECD/LEGAL/0449"
+      },
+      {
+        "source": "OECD/LEGAL/0449",
+        "relation": "DEFINES",
+        "target": "AI terminology"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_12",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_13",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_14",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_15",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "CHIPS and Science Act",
+        "relation": "SUPPORTS",
+        "target": "National Science Foundation (NSF)"
+      },
+      {
+        "source": "Advancing American AI Act",
+        "relation": "REQUIRES",
+        "target": "Office of Management and Budget (OMB)"
+      },
+      {
+        "source": "US President Donald J. Trump",
+        "relation": "INTRODUCED",
+        "target": "National AI Advisory Committee (NAIAC)"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_16",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "National Conference of State Legislatures",
+        "relation": "TRACKS",
+        "target": "S.B. 942"
+      },
+      {
+        "source": "National Conference of State Legislatures",
+        "relation": "TRACKS",
+        "target": "A.B. 2013"
+      },
+      {
+        "source": "National Conference of State Legislatures",
+        "relation": "TRACKS",
+        "target": "S.B. 1047"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_17",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_18",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Bipartisan Senate AI Working Group",
+        "relation": "HOSTED",
+        "target": "AI Insight Forums"
+      },
+      {
+        "source": "Congress",
+        "relation": "ESTABLISHED",
+        "target": "Bipartisan Senate AI Working Group"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_19",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "White Paper",
+        "relation": "SUPPORTS",
+        "target": "OMB"
+      },
+      {
+        "source": "OMB",
+        "relation": "USES",
+        "target": "Federal Register"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_20",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Donald Trump",
+        "relation": "REVOKED",
+        "target": "EO 14110"
+      },
+      {
+        "source": "Donald Trump",
+        "relation": "ISSUED",
+        "target": "EO 14148"
+      },
+      {
+        "source": "Donald Trump",
+        "relation": "ISSUED",
+        "target": "EO 13960"
+      },
+      {
+        "source": "Donald Trump",
+        "relation": "ISSUED",
+        "target": "EO 13859"
+      },
+      {
+        "source": "EO 14148",
+        "relation": "REVOKED",
+        "target": "EO 14110"
+      },
+      {
+        "source": "NSF",
+        "relation": "REQUESTED",
+        "target": "EO 14179"
+      },
+      {
+        "source": "Vice President JD Vance",
+        "relation": "SUPPORTS",
+        "target": "EO 14179"
+      },
+      {
+        "source": "Donald Trump",
+        "relation": "ISSUED",
+        "target": "EO 14179"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_21",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_22",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "EO 14110",
+        "relation": "REGULATES",
+        "target": "FLOPs"
+      },
+      {
+        "source": "EO 14110",
+        "relation": "REGULATES",
+        "target": "OpenAI"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "USES",
+        "target": "FLOPs"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_23",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "S. 2892",
+        "relation": "PART_OF",
+        "target": "Algorithmic Accountability Act"
+      },
+      {
+        "source": "H.R. 5628",
+        "relation": "PART_OF",
+        "target": "Algorithmic Accountability Act"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_24",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Bureau of Technology",
+        "relation": "SUPPORTS",
+        "target": "FTC"
+      },
+      {
+        "source": "Jakob Mokander et al.",
+        "relation": "AUTHORED",
+        "target": "US Algorithmic Accountability Act"
+      },
+      {
+        "source": "US Algorithmic Accountability Act",
+        "relation": "COMPARES",
+        "target": "Algorithmic Accountability Act"
+      },
+      {
+        "source": "CRS Report R47997",
+        "relation": "INFORMS",
+        "target": "US Algorithmic Accountability Act"
+      },
+      {
+        "source": "CRS Insight IN12222",
+        "relation": "INFORMS",
+        "target": "US Algorithmic Accountability Act"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_25",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "US",
+        "relation": "COMPARES",
+        "target": "UK"
+      },
+      {
+        "source": "US",
+        "relation": "COMPARES",
+        "target": "EU"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_26",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "DSIT",
+        "relation": "SUPPORTS",
+        "target": "UK government"
+      },
+      {
+        "source": "UK government",
+        "relation": "DEVELOPED",
+        "target": "DSIT"
+      },
+      {
+        "source": "UK government",
+        "relation": "IMPLEMENTED",
+        "target": "DSIT"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_27",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "European Commission",
+        "relation": "RELEASED",
+        "target": "EU"
+      },
+      {
+        "source": "EU",
+        "relation": "INCLUDES",
+        "target": "European Commission"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_28",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "European Parliament",
+        "relation": "PART_OF",
+        "target": "EU"
+      },
+      {
+        "source": "European Commission",
+        "relation": "PART_OF",
+        "target": "EU"
+      },
+      {
+        "source": "Council of the European Union",
+        "relation": "PART_OF",
+        "target": "EU"
+      },
+      {
+        "source": "European Commission",
+        "relation": "DEVELOPED",
+        "target": "European AI Act"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_29",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_30",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_31",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Meta",
+        "relation": "DECLINES_TO_IMPLEMENT",
+        "target": "EU AI Act"
+      },
+      {
+        "source": "Apple",
+        "relation": "DECLINES_TO_IMPLEMENT",
+        "target": "EU AI Act"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_32",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_33",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_34",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "United States",
+        "relation": "COMPARES",
+        "target": "UK"
+      },
+      {
+        "source": "United States",
+        "relation": "COMPARES",
+        "target": "EU"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_35",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Global Partnership on Artificial Intelligence (GPAI)",
+        "relation": "PARTNERED_WITH",
+        "target": "OECD"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_36",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_37",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "FTC",
+        "relation": "BROUGHT_ACTION_AGAINST",
+        "target": "Rite Aid"
+      },
+      {
+        "source": "Federal Trade Commission",
+        "relation": "PART_OF",
+        "target": "FTC"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_38",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Congress",
+        "relation": "CONSIDERS",
+        "target": "NIST AISI"
+      },
+      {
+        "source": "Food and Drug Administration",
+        "relation": "RELEASED",
+        "target": "Federal Register"
+      },
+      {
+        "source": "Congress",
+        "relation": "REQUIRES",
+        "target": "Food and Drug Administration"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_39",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "U. S. Chamber of Commerce",
+        "relation": "SUPPORTS",
+        "target": "Preventing Algorithmic Collusion Act of 2025"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_40",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_41",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_42",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "G7",
+        "relation": "INCLUDES",
+        "target": "United States"
+      },
+      {
+        "source": "G7",
+        "relation": "INCLUDES",
+        "target": "UK"
+      },
+      {
+        "source": "G7",
+        "relation": "INCLUDES",
+        "target": "EU"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_43",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_44",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "White House",
+        "relation": "RELEASES",
+        "target": "M-25-21"
+      },
+      {
+        "source": "OMB",
+        "relation": "RELEASES",
+        "target": "M-25-21"
+      },
+      {
+        "source": "Stanford University",
+        "relation": "RELEASES",
+        "target": "AI Index 2025 Annual Report"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_45",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Advancing American AI Act",
+        "relation": "SUPPORTS",
+        "target": "OMB"
+      },
+      {
+        "source": "Executive Order 14110",
+        "relation": "SUPPORTS",
+        "target": "OMB"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_46",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Office of House Speaker Mike Johnson",
+        "relation": "LAUNCHES",
+        "target": "House Task Force on AI"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_47",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_48",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_49",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_50",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_51",
+    "article_id": "art_13",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_13_chunk_52",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "OpenAI",
+        "relation": "DEVELOPED",
+        "target": "LangChain"
+      },
+      {
+        "source": "Google",
+        "relation": "DEVELOPED",
+        "target": "FAISS"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_53",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "Congressional Research Service (CRS)",
+        "relation": "OPERATES_UNDER",
+        "target": "U.S. Code"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_13_chunk_54",
+    "article_id": "art_13",
+    "relationships": [
+      {
+        "source": "@congressdotgov",
+        "relation": "PART_OF",
+        "target": "Congress.gov"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_14_chunk_1",
+    "article_id": "art_14",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_14_chunk_2",
+    "article_id": "art_14",
+    "relationships": [
+      {
+        "source": "Administration",
+        "relation": "SUPPORTS",
+        "target": "AI Model Developers"
+      },
+      {
+        "source": "Congress",
+        "relation": "DEVELOPED",
+        "target": "TAKE IT DOWN Act"
+      },
+      {
+        "source": "Judiciary",
+        "relation": "ASSESSES",
+        "target": "Copyright"
+      },
+      {
+        "source": "Judiciary",
+        "relation": "ASSESSES",
+        "target": "Fair Use"
+      },
+      {
+        "source": "Intellectual Property Rights Holders",
+        "relation": "COLLECTIVELY_NEGOTIATES",
+        "target": "AI Model Developers"
+      },
+      {
+        "source": "Federal Government",
+        "relation": "PROVIDES",
+        "target": "Free Speech Protection"
+      },
+      {
+        "source": "Congress",
+        "relation": "CONSIDERS",
+        "target": "Federal Preemption of State AI Regulation"
+      },
+      {
+        "source": "Congress",
+        "relation": "EMPOWERS",
+        "target": "Parents and Guardians"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_14_chunk_3",
+    "article_id": "art_14",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_14_chunk_4",
+    "article_id": "art_14",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_14_chunk_5",
+    "article_id": "art_14",
+    "relationships": [
+      {
+        "source": "WilmerHale",
+        "relation": "EMPLOYS",
+        "target": "Evers_Arianna"
+      },
+      {
+        "source": "WilmerHale",
+        "relation": "EMPLOYS",
+        "target": "Geltzer_Joshua A."
+      },
+      {
+        "source": "WilmerHale",
+        "relation": "EMPLOYS",
+        "target": "You_Jack"
+      },
+      {
+        "source": "WilmerHale",
+        "relation": "EMPLOYS",
+        "target": "Collett_Molly"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_14_chunk_6",
+    "article_id": "art_14",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_1",
+    "article_id": "art_15",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_2",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "White & Case",
+        "relation": "SUPPORTS",
+        "target": "AI Watch"
+      },
+      {
+        "source": "G7",
+        "relation": "RESPONDS",
+        "target": "AI Watch"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_15_chunk_3",
+    "article_id": "art_15",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_4",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "UK",
+        "relation": "IMPLEMENTED",
+        "target": "EU AI Act"
+      },
+      {
+        "source": "US",
+        "relation": "SUPPORTS",
+        "target": "Federal Trade Commission"
+      },
+      {
+        "source": "Federal Trade Commission",
+        "relation": "COLLABORATES_WITH",
+        "target": "Equal Employment Opportunity Commission"
+      },
+      {
+        "source": "Federal Trade Commission",
+        "relation": "COLLABORATES_WITH",
+        "target": "Consumer Financial Protection Bureau"
+      },
+      {
+        "source": "Federal Trade Commission",
+        "relation": "COLLABORATES_WITH",
+        "target": "Department of Justice"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_15_chunk_5",
+    "article_id": "art_15",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_6",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "Czech Republic",
+        "relation": "IMPLEMENTED",
+        "target": "EU AI Act"
+      },
+      {
+        "source": "European Union",
+        "relation": "INTRODUCED",
+        "target": "EU AI Act"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_15_chunk_7",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "France",
+        "relation": "PART_OF",
+        "target": "EU"
+      },
+      {
+        "source": "G7",
+        "relation": "SUPPORTS",
+        "target": "EU"
+      },
+      {
+        "source": "Germany",
+        "relation": "PART_OF",
+        "target": "G7"
+      },
+      {
+        "source": "Paris",
+        "relation": "PART_OF",
+        "target": "France"
+      },
+      {
+        "source": "France",
+        "relation": "PART_OF",
+        "target": "G7"
+      },
+      {
+        "source": "OECD",
+        "relation": "SUPPORTS",
+        "target": "EU"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_15_chunk_8",
+    "article_id": "art_15",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_9",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "President Trump",
+        "relation": "ISSUED",
+        "target": "Removing Barriers EO"
+      },
+      {
+        "source": "President Trump",
+        "relation": "SIGNALS",
+        "target": "AI legislation"
+      },
+      {
+        "source": "Removing Barriers EO",
+        "relation": "RESCINDS",
+        "target": "Biden EO"
+      },
+      {
+        "source": "US Congress",
+        "relation": "CONSIDERS",
+        "target": "AI legislation"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_15_chunk_10",
+    "article_id": "art_15",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_15_chunk_11",
+    "article_id": "art_15",
+    "relationships": [
+      {
+        "source": "Biden",
+        "relation": "ISSUED",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Adobe",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Amazon",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Anthropic",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Cohere",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Google",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "IBM",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Inflection",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Meta",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Microsoft",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "NVIDIA",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Palantir",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Salesforce",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Scale AI",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      },
+      {
+        "source": "Stability AI",
+        "relation": "SUPPORTS",
+        "target": "AI Bill of Rights"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_16_chunk_1",
+    "article_id": "art_16",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_16_chunk_2",
+    "article_id": "art_16",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_16_chunk_3",
+    "article_id": "art_16",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_16_chunk_4",
+    "article_id": "art_16",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_16_chunk_5",
+    "article_id": "art_16",
+    "relationships": [
+      {
+        "source": "Georgetown University",
+        "relation": "PART_OF",
+        "target": "Walsh School of Foreign Service"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_1",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "Salesforce, Inc.",
+        "relation": "SUPPORTS",
+        "target": "techUK"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_2",
+    "article_id": "art_17",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_17_chunk_3",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "techUK",
+        "relation": "LEADS_DEVELOPMENT",
+        "target": "Seagate"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_4",
+    "article_id": "art_17",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_17_chunk_5",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "techUK",
+        "relation": "SUPPORTS",
+        "target": "Satellite Applications Catapult"
+      },
+      {
+        "source": "techUK",
+        "relation": "SUPPORTS",
+        "target": "Reaction Engines"
+      },
+      {
+        "source": "techUK",
+        "relation": "SUPPORTS",
+        "target": "Agri-TechE"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_6",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "Institutions of Innovation",
+        "relation": "SUPPORTS",
+        "target": "CAA"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "techUK"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "NHS Test & Trace"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "Department for Education"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "Cabinet Office"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "House of Commons"
+      },
+      {
+        "source": "Rory Daniels",
+        "relation": "WORKS_FOR",
+        "target": "House of Lords"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_7",
+    "article_id": "art_17",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_17_chunk_8",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "techUK",
+        "relation": "RUNNING",
+        "target": "Rory Daniels"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_17_chunk_9",
+    "article_id": "art_17",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_17_chunk_10",
+    "article_id": "art_17",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_17_chunk_11",
+    "article_id": "art_17",
+    "relationships": [
+      {
+        "source": "techUK Annual Dinner",
+        "relation": "SUPPORTS",
+        "target": "Kanishka Narayan MP"
+      },
+      {
+        "source": "techUK Annual Dinner",
+        "relation": "SUPPORTS",
+        "target": "Beth Rigby"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_18_chunk_1",
+    "article_id": "art_18",
+    "relationships": [
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Embedding Model"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Sentence-BERT"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "OpenAI"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "text-embeddings"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Pinecone"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Elasticsearch"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Milvus"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "FAISS"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "ChromaDB"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "HNSW"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "IVF"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Pinecone Indexes"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Python Flask API"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Redis"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_18_chunk_2",
+    "article_id": "art_18",
+    "relationships": [
+      {
+        "source": "Milvus",
+        "relation": "USES",
+        "target": "Zilliz Cloud"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_19_chunk_1",
+    "article_id": "art_19",
+    "relationships": [
+      {
+        "source": "Semantic Search",
+        "relation": "USES",
+        "target": "Vector database"
+      },
+      {
+        "source": "Semantic Search",
+        "relation": "IMPLEMENTS",
+        "target": "FAISS"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_20_chunk_1",
+    "article_id": "art_20",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_20_chunk_2",
+    "article_id": "art_20",
+    "relationships": [
+      {
+        "source": "Elasticsearch",
+        "relation": "USES",
+        "target": "Dense vector model"
+      },
+      {
+        "source": "Elasticsearch",
+        "relation": "USES",
+        "target": "Sparse vector model"
+      },
+      {
+        "source": "ELSER",
+        "relation": "USED_BY",
+        "target": "Elasticsearch"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_20_chunk_3",
+    "article_id": "art_20",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_20_chunk_4",
+    "article_id": "art_20",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_21_chunk_1",
+    "article_id": "art_21",
+    "relationships": [
+      {
+        "source": "OpenAI",
+        "relation": "PROVIDES",
+        "target": "GPT-4"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_21_chunk_2",
+    "article_id": "art_21",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_21_chunk_3",
+    "article_id": "art_21",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_21_chunk_4",
+    "article_id": "art_21",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_21_chunk_5",
+    "article_id": "art_21",
+    "relationships": [
+      {
+        "source": "Retrieval Systems",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      },
+      {
+        "source": "ChromaDB",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Systems"
+      },
+      {
+        "source": "FAISS",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Systems"
+      },
+      {
+        "source": "Pinecone",
+        "relation": "SUPPORTS",
+        "target": "Retrieval Systems"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_21_chunk_6",
+    "article_id": "art_21",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_22_chunk_1",
+    "article_id": "art_22",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_22_chunk_2",
+    "article_id": "art_22",
+    "relationships": [
+      {
+        "source": "FastAPI",
+        "relation": "USES",
+        "target": "Sentence Transformers"
+      },
+      {
+        "source": "Pinecone",
+        "relation": "USES",
+        "target": "Sentence Transformers"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_22_chunk_3",
+    "article_id": "art_22",
+    "relationships": [
+      {
+        "source": "Amdjed Bensalah",
+        "relation": "WORKS_FOR",
+        "target": "OpenAI"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_1",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Graphs",
+        "relation": "USES",
+        "target": "AI Algorithms"
+      },
+      {
+        "source": "Personal Assistant",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      },
+      {
+        "source": "Recommender System",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      },
+      {
+        "source": "Search Engine",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_2",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Graphs",
+        "relation": "USES",
+        "target": "Machine Learning Algorithms"
+      },
+      {
+        "source": "Knowledge Graphs",
+        "relation": "USES",
+        "target": "Feature Engineering"
+      },
+      {
+        "source": "Graph Data Science",
+        "relation": "USES",
+        "target": "Machine Learning Algorithms"
+      },
+      {
+        "source": "Graph Data Science",
+        "relation": "USES",
+        "target": "Feature Engineering"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_3",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Engineering",
+        "relation": "USES",
+        "target": "Wordnet"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_4",
+    "article_id": "art_23",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_23_chunk_5",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Graph",
+        "relation": "USES",
+        "target": "AI Algorithms"
+      },
+      {
+        "source": "Personal Assistants",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      },
+      {
+        "source": "Recommender Systems",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      },
+      {
+        "source": "Search Engines",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_6",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Graph Data Science",
+        "relation": "USES",
+        "target": "Graph Algorithms"
+      },
+      {
+        "source": "Graph Data Science",
+        "relation": "USES",
+        "target": "graph queries"
+      },
+      {
+        "source": "Graph Data Science",
+        "relation": "USES",
+        "target": "visualizations"
+      },
+      {
+        "source": "Knowledge Graphs",
+        "relation": "USES",
+        "target": "Graph Algorithms"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_7",
+    "article_id": "art_23",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_23_chunk_8",
+    "article_id": "art_23",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_23_chunk_9",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Graph",
+        "relation": "USES",
+        "target": "AI Techniques"
+      },
+      {
+        "source": "Personal Assistants",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      },
+      {
+        "source": "Recommender Systems",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      },
+      {
+        "source": "Search Engines",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_10",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Engineering",
+        "relation": "USES",
+        "target": "Description Logic"
+      },
+      {
+        "source": "Knowledge Engineering",
+        "relation": "USES",
+        "target": "Logic Programs"
+      },
+      {
+        "source": "Knowledge Engineering",
+        "relation": "USES",
+        "target": "Graphical Models"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_11",
+    "article_id": "art_23",
+    "relationships": [
+      {
+        "source": "Knowledge Graphs",
+        "relation": "ENABLER",
+        "target": "Graph Data Science"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_23_chunk_12",
+    "article_id": "art_23",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_24_chunk_1",
+    "article_id": "art_24",
+    "relationships": [
+      {
+        "source": "KNOWLEDGE FEEDS",
+        "relation": "USES",
+        "target": "DISQOVER"
+      },
+      {
+        "source": "ONTOFORCE",
+        "relation": "PART_OF",
+        "target": "KNOWLEDGE FEEDS"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_24_chunk_2",
+    "article_id": "art_24",
+    "relationships": [
+      {
+        "source": "Knowledge-based models",
+        "relation": "USES",
+        "target": "Knowledge Graph"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_24_chunk_3",
+    "article_id": "art_24",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "LLMs"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_24_chunk_4",
+    "article_id": "art_24",
+    "relationships": [
+      {
+        "source": "ONTOFORCE",
+        "relation": "SUPPORTS",
+        "target": "DISQOVER"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_25_chunk_1",
+    "article_id": "art_25",
+    "relationships": [
+      {
+        "source": "Gartner",
+        "relation": "PUBLISHED",
+        "target": "AI Analytics and Data Sciences"
+      },
+      {
+        "source": "AI Analytics and Data Sciences",
+        "relation": "CONTAINS",
+        "target": "Deepti Soni"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_25_chunk_2",
+    "article_id": "art_25",
+    "relationships": [
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "AI revolution"
+      },
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "Relationship modeling"
+      },
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      },
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "Network analysis"
+      },
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "Graph-based Machine Learning"
+      },
+      {
+        "source": "Graph technology",
+        "relation": "USES",
+        "target": "Explainability"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_25_chunk_3",
+    "article_id": "art_25",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_26_chunk_1",
+    "article_id": "art_26",
+    "relationships": [
+      {
+        "source": "Neo4j",
+        "relation": "USES",
+        "target": "GraphAware"
+      },
+      {
+        "source": "Neo4j",
+        "relation": "SUPPORTS",
+        "target": "Knowledge Graphs"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_26_chunk_2",
+    "article_id": "art_26",
+    "relationships": [
+      {
+        "source": "Knowledge Graphs",
+        "relation": "USES",
+        "target": "Graph Machine Learning"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_26_chunk_3",
+    "article_id": "art_26",
+    "relationships": [
+      {
+        "source": "Contextual AI",
+        "relation": "USES",
+        "target": "Knowledge Graphs"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_26_chunk_4",
+    "article_id": "art_26",
+    "relationships": [
+      {
+        "source": "Knowledge Graph",
+        "relation": "USES",
+        "target": "GraphRAG"
+      },
+      {
+        "source": "Knowledge Graph",
+        "relation": "USES",
+        "target": "LlamaIndex"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_26_chunk_5",
+    "article_id": "art_26",
+    "relationships": [
+      {
+        "source": "Knowledge Graph",
+        "relation": "USES",
+        "target": "GraphRAG"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_26_chunk_6",
+    "article_id": "art_26",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_27_chunk_1",
+    "article_id": "art_27",
+    "relationships": [
+      {
+        "source": "Kuzu",
+        "relation": "USES",
+        "target": "MCP"
+      },
+      {
+        "source": "Claude",
+        "relation": "SUPPORTS",
+        "target": "MCP"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_27_chunk_2",
+    "article_id": "art_27",
+    "relationships": [
+      {
+        "source": "GraphRAG",
+        "relation": "USES",
+        "target": "LlamaIndex"
+      },
+      {
+        "source": "Agentic RAG",
+        "relation": "USES",
+        "target": "LangChain"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_27_chunk_3",
+    "article_id": "art_27",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_27_chunk_4",
+    "article_id": "art_27",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_27_chunk_5",
+    "article_id": "art_27",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_28_chunk_1",
+    "article_id": "art_28",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_28_chunk_2",
+    "article_id": "art_28",
+    "relationships": [
+      {
+        "source": "Claude",
+        "relation": "USES",
+        "target": "Retrieval Augmented Generation"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_28_chunk_3",
+    "article_id": "art_28",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_28_chunk_4",
+    "article_id": "art_28",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Vector Similarity Search"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_28_chunk_5",
+    "article_id": "art_28",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_29_chunk_1",
+    "article_id": "art_29",
+    "relationships": [
+      {
+        "source": "Kiro's executable specs",
+        "relation": "INTRODUCED",
+        "target": "ResidentPositive4122"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_29_chunk_2",
+    "article_id": "art_29",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_29_chunk_3",
+    "article_id": "art_29",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Weaviate"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_29_chunk_4",
+    "article_id": "art_29",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "LoRA"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_29_chunk_5",
+    "article_id": "art_29",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_29_chunk_6",
+    "article_id": "art_29",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "LlamaIndex"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Neo4j"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "ChromaDB"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "FAISS"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Milvus"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Weaviate"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_29_chunk_7",
+    "article_id": "art_29",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_29_chunk_8",
+    "article_id": "art_29",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_30_chunk_1",
+    "article_id": "art_30",
+    "relationships": [
+      {
+        "source": "ChatGPT",
+        "relation": "USES",
+        "target": "DoorDash"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_30_chunk_2",
+    "article_id": "art_30",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_30_chunk_3",
+    "article_id": "art_30",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_31_chunk_1",
+    "article_id": "art_31",
+    "relationships": [
+      {
+        "source": "Claude",
+        "relation": "SUPPORTS",
+        "target": "OpenAI"
+      },
+      {
+        "source": "Claude",
+        "relation": "SUPPORTS",
+        "target": "Anthropic"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_31_chunk_2",
+    "article_id": "art_31",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_31_chunk_3",
+    "article_id": "art_31",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_32_chunk_1",
+    "article_id": "art_32",
+    "relationships": [
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "AI Security Framework"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "NIST AI RMF"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "DASF"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "MLOps"
+      },
+      {
+        "source": "Retrieval Augmented Generation",
+        "relation": "USES",
+        "target": "Hybrid Retrieval"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_32_chunk_2",
+    "article_id": "art_32",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_32_chunk_3",
+    "article_id": "art_32",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_33_chunk_1",
+    "article_id": "art_33",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_33_chunk_2",
+    "article_id": "art_33",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_33_chunk_3",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "Qwen3.6",
+        "relation": "USES",
+        "target": "GPT 5.5/Opus 4.8"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_33_chunk_4",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "Gemma4-26B-A4B",
+        "relation": "USES",
+        "target": "Qwen3.6-35B-A3B"
+      },
+      {
+        "source": "Gemma4-31B-QAT + Assistant",
+        "relation": "USES",
+        "target": "Qwen3.6-27B MTP"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_33_chunk_5",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "Gemma",
+        "relation": "USES",
+        "target": "Qwen3.6"
+      },
+      {
+        "source": "Claude",
+        "relation": "USES",
+        "target": "Qwen3.6"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_33_chunk_6",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "Qwen",
+        "relation": "USES",
+        "target": "LLaMA.cpp agent+Qwen3.6-27B+3090"
+      },
+      {
+        "source": "Qwen",
+        "relation": "IMPLEMENTS",
+        "target": "Hermes Agent"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_33_chunk_7",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "VMware"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_33_chunk_8",
+    "article_id": "art_33",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_33_chunk_9",
+    "article_id": "art_33",
+    "relationships": [
+      {
+        "source": "Reddit",
+        "relation": "PART_OF",
+        "target": "Reddit, Inc."
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_34_chunk_1",
+    "article_id": "art_34",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_34_chunk_2",
+    "article_id": "art_34",
+    "relationships": [
+      {
+        "source": "OpenAI",
+        "relation": "USES",
+        "target": "Mistral"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "USES",
+        "target": "Mixtral"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_34_chunk_3",
+    "article_id": "art_34",
+    "relationships": [
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "AWS Bedrock"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "CodeRabbitAI"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "TheMightyDice"
+      },
+      {
+        "source": "OpenAI",
+        "relation": "SUPPORTS",
+        "target": "PermanentLiminality"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_34_chunk_4",
+    "article_id": "art_34",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_34_chunk_5",
+    "article_id": "art_34",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_34_chunk_6",
+    "article_id": "art_34",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_35_chunk_1",
+    "article_id": "art_35",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_35_chunk_2",
+    "article_id": "art_35",
+    "relationships": [
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "LoneStriker_Smaug-Llama-3-70B-Instruct-6.0bpw-h6-exl2"
+      },
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "LoneStriker_Llama-3-70B-Instruct-Gradient-262k-6.0bpw-h6-exl2main"
+      },
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "LoneStriker_llama-3-70B-Instruct-abliterated-4.0bpw-h6-exl2_main"
+      },
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "Cat_Llama-3-70B-instruct-exl25.0bpw"
+      },
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "turboderp_Cat-Llama-3-70B-instruct-exl25.0bpw Cat"
+      },
+      {
+        "source": "Smaug-Llama3",
+        "relation": "USES",
+        "target": "turboderp_Cat-Llama-3-70B-instruct-exl25.0bpw -c Q4"
+      },
+      {
+        "source": "Mixtral 8x22b",
+        "relation": "USES",
+        "target": "turboderp_Mixtral-8x22B-Instruct-v0.1-exl24.5bpw"
+      },
+      {
+        "source": "WizardLM2 8x22b",
+        "relation": "USES",
+        "target": "turboderp_WizardLM-2-8x22B_exl2_4.0bpw -c Q4"
+      },
+      {
+        "source": "Dracones_WizardLM-2-8x22B_exl2_4.0bpw",
+        "relation": "USES",
+        "target": "turboderp_command-r-plus-103B-exl24.0bpw -c Q4"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_35_chunk_3",
+    "article_id": "art_35",
+    "relationships": [
+      {
+        "source": "C4AI Command R+",
+        "relation": "USES",
+        "target": "Claude"
+      },
+      {
+        "source": "WizardLM 8x22B",
+        "relation": "USES",
+        "target": "Llama-3-70B-Instruct-Gradient"
+      },
+      {
+        "source": "WizardLM 8x22B",
+        "relation": "USES",
+        "target": "GPT-4o"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_35_chunk_4",
+    "article_id": "art_35",
+    "relationships": [
+      {
+        "source": "Llama 70b",
+        "relation": "USES",
+        "target": "Ollama"
+      },
+      {
+        "source": "Codestral",
+        "relation": "SUPPORTS",
+        "target": "Neovim"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_35_chunk_5",
+    "article_id": "art_35",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_36_chunk_1",
+    "article_id": "art_36",
+    "relationships": [
+      {
+        "source": "InternVL-Chat-V1.5",
+        "relation": "USES",
+        "target": "OpenGVLab"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_36_chunk_2",
+    "article_id": "art_36",
+    "relationships": [
+      {
+        "source": "Groq",
+        "relation": "INVENTED",
+        "target": "TPU"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_37_chunk_1",
+    "article_id": "art_37",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_37_chunk_2",
+    "article_id": "art_37",
+    "relationships": [
+      {
+        "source": "Silly Tavern",
+        "relation": "USES",
+        "target": "u/SlowFail2433"
+      },
+      {
+        "source": "Silly Tavern",
+        "relation": "USES",
+        "target": "FlamaVadim"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_37_chunk_3",
+    "article_id": "art_37",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_37_chunk_4",
+    "article_id": "art_37",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_37_chunk_5",
+    "article_id": "art_37",
+    "relationships": [
+      {
+        "source": "GPT-4",
+        "relation": "USES",
+        "target": "GraphRAG"
+      },
+      {
+        "source": "Claude",
+        "relation": "USES",
+        "target": "LightRAG"
+      },
+      {
+        "source": "Llama",
+        "relation": "USES",
+        "target": "Agentic RAG"
+      },
+      {
+        "source": "Mistral",
+        "relation": "USES",
+        "target": "LangChain"
+      },
+      {
+        "source": "GPT-4",
+        "relation": "USES",
+        "target": "LlamaIndex"
+      }
+    ]
+  },
+  {
+    "chunk_id": "art_37_chunk_6",
+    "article_id": "art_37",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_38_chunk_1",
+    "article_id": "art_38",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_39_chunk_1",
+    "article_id": "art_39",
+    "relationships": []
+  },
+  {
+    "chunk_id": "art_40_chunk_1",
+    "article_id": "art_40",
+    "relationships": []
+  }
+]

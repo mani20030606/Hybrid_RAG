@@ -1,0 +1,12 @@
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+vectors/chroma_data/
+chroma.sqlite3
+
+.vscode/
+
+*.log

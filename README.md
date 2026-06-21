@@ -42,61 +42,57 @@ Core capabilities:
                                          │
                                          ▼
                               ┌─────────────────────┐
-                              │    Data Cleaning      │
+                              │    Data Cleaning     │
                               └──────────┬───────────┘
                                          │
                                          ▼
                               ┌─────────────────────┐
-                              │    Text Chunking      │
+                              │    Text Chunking     │
                               └──────────┬───────────┘
                                          │
                     ┌────────────────────┴────────────────────┐
                     │                                         │
                     ▼                                         ▼
-        ┌─────────────────────┐                   ┌─────────────────────┐
-        │ Entity Extraction    │                   │ Embedding Creation   │
-        │ (Ollama Qwen 2.5 3B  │                   │ (all-MiniLM-L6-v2)   │
+        ┌─────────────────────┐                     ┌─────────────────────┐
+        │ Entity Extraction    │                    │ Embedding Creation   │
+        │ (Ollama Qwen 2.5 3B  │                    │ (all-MiniLM-L6-v2)   │
         │  — local)             │                   └──────────┬───────────┘
         └──────────┬───────────┘                               │
                     │                                         ▼
                     ▼                               ┌─────────────────────┐
-        ┌─────────────────────┐                   │  ChromaDB Vector    │
-        │   Deduplication       │                   │      Store           │
+        ┌─────────────────────┐                    │  ChromaDB Vector     │
+        │   Deduplication       │                  │      Store           │
         └──────────┬───────────┘                   └──────────┬───────────┘
-                    │                                         │
-                    ▼                                         │
-        ┌─────────────────────┐                               │
-        │  Relationship         │                               │
-        │  Extraction            │                               │
-        └──────────┬───────────┘                               │
-                    │                                         │
-                    ▼                                         │
-        ┌─────────────────────┐                               │
-        │  Neo4j Knowledge      │                               │
-        │      Graph             │                               │
-        └──────────┬───────────┘                               │
-                    │                                         │
+                   │                                         │
+                   ▼                                         │
+        ┌─────────────────────┐                              │
+        │  Relationship       │                              │
+        │  Extraction         │                              │
+        └──────────┬──────────┘                              │
+                   │                                         │
+                   ▼                                         │
+        ┌─────────────────────┐                              │
+        │  Neo4j Knowledge    │                              │
+        │      Graph          │                              │
+        └──────────┬──────────┘                              │
+                   │                                         │
                     └────────────────────┬────────────────────┘
                                          ▼
                               ┌─────────────────────┐
-                              │  Hybrid Retrieval      │
-                              │  (Graph + Vector)      │
-                              └──────────┬───────────┘
+                              │  Hybrid Retrieval   │
+                              │  (Graph + Vector)   │
+                              └──────────┬──────────┘
+                                         ▼
+                              
+                                         
+                              ┌─────────────────────┐
+                              │  Answer Generation  │
+                              │  (Groq / Gemini)    │
+                              └──────────┬──────────┘
                                          ▼
                               ┌─────────────────────┐
-                              │   Context Fusion       │
-                              │ (+ live web search      │
-                              │   via Tavily/DDG)        │
-                              └──────────┬───────────┘
-                                         ▼
-                              ┌─────────────────────┐
-                              │  Answer Generation     │
-                              │  (Groq + Gemini)        │
-                              └──────────┬───────────┘
-                                         ▼
-                              ┌─────────────────────┐
-                              │    Final Answer         │
-                              │  (Streamlit Interface)  │
+                              │    Final Answer     │
+                              │(Streamlit Interface)│
                               └─────────────────────┘
 ```
 
